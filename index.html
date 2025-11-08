@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulces - Postres y Tortas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Dulce Tentación</h1>
+        <h2>Postres y Tortas Artesanales</h2>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Nuestros Productos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección principal -->
+    <section id="inicio">
+        <h2>Bienvenidos</h2>
+        <p><strong>Dulce Tentación</strong> es un emprendimiento familiar dedicado a la elaboración de <em>postres caseros, tortas y pasteles personalizados</em> con ingredientes naturales y mucho amor.</p>
+
+        <p>Nuestro objetivo es <mark>endulzaras tus momentos especiales</mark> con productos de la más alta calidad y sabor.</p>
+    </section>
+
+    <!-- Listas -->
+    <section id="productos">
+        <h2>Nuestros Productos</h2>
+
+        <h3>Tipos de postres:</h3>
+        <ul>
+            <li>Cheesecake de frutos rojos</li>
+            <li>Tiramisú</li>
+            <li>Brownies con nuez</li>
+            <li>Mousse de maracuyá</li>
+        </ul>
+
+        <h3>Tortas personalizadas (sabores disponibles):</h3>
+        <ol>
+            <li>Chocolate</li>
+            <li>Vainilla</li>
+            <li>Red Velvet</li>
+            <li>Zanahoria</li>
+        </ol>
+    </section>
+
+    <!-- Contenido multimedia -->
+    <section id="galeria">
+        <h2>Galería de Postres</h2>
+        <figure>
+            <img src="imagenes/cheesek.jpeg" alt="Cheesecake de frutos rojos" width="300">
+            <figcaption>Cheesecake artesanal</figcaption>
+        </figure>
+        <figure>
+            <img src="imagenes/cheesek.jpeg" alt="Cheesecake de frutos rojos" width="300">
+            <img src="imagenes/cho.jpeg" alt="Torta de chocolate" width="300">
+            <figcaption>Torta de chocolate con ganache</figcaption>
+        </figure>
+
+        <h3>Video de elaboración</h3>
+        <video controls width="400">
+            <source src="videos/elaboracion.mp4" type="video/mp4">
+            Tu navegador no soporta video HTML5.
+        </video>
+    </section>
+
+    <!-- Tabla -->
+    <section>
+        <h2>Tabla de precios</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Tamaño</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Cheesecake</td>
+                    <td>Mediano</td>
+                    <td>$24.000</td>
+                </tr>
+                <tr>
+                    <td>Torta de chocolate</td>
+                    <td>Grande</td>
+                    <td>$41.000</td>
+                </tr>
+                <tr>
+                    <td>Mousse de maracuyá</td>
+                    <td>Pequeño</td>
+                    <td>$19.000</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Formularios -->
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <form action="#" method="post">
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="email">Correo electrónico:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="producto">Producto de interés:</label><br>
+            <select id="producto" name="producto">
+                <option value="cheesecake">Cheesecake</option>
+                <option value="torta-chocolate">Torta de chocolate</option>
+                <option value="brownie">Brownie</option>
+                <option value="otro">Otro</option>
+            </select><br><br>
+
+            <label for="mensaje">Mensaje o pedido especial:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="4"></textarea><br><br>
+
+            <input type="submit" value="Enviar pedido">
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Dulce Tentación | Síguenos en 
+            <a href="https://www.instagram.com" target="_blank">Instagram</a> y 
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        </p>
+    </footer>
+
+</body>
+</html>

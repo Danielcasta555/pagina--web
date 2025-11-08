@@ -1,0 +1,101 @@
+/* Estilos generales */
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #fffaf7;
+    color: #373333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header {
+    background-color: #ea7e81;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Secciones */
+section {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Tablas */
+table {
+    width: 80%;
+    margin: 10px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ff9a9e;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #ff9a9e;
+    color: rgb(230, 227, 227);
+}
+
+/* Formularios */
+form {
+    background-color: #ffe3e3;
+    padding: 15px;
+    border-radius: 10px;
+    width: 80%;
+    margin: auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+input[type="submit"] {
+    background-color: #ff9a9e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #ff7e8a;
+}
+
+/* Imágenes y multimedia */
+figure {
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+}
+
+footer {
+    background-color: #ffb6b9;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
